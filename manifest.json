@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown and LaTeX reader",
+  "version": "1.1",
+  "description": "Turn Markdown and LaTeX math into readable text.",
+  "action": {
+    "default_title": "Open Markdown and LaTeX reader"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "sidePanel"
+  ],
+  "side_panel": {
+    "default_path": "app.html"
+  },
+  "minimum_chrome_version": "116"
+}
